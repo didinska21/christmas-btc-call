@@ -7,6 +7,12 @@ Three drivers decide Christmas. (1) The crash was a leveraged-long liquidation c
 
 Call: BTC closes Christmas Day at $52,000, range $46,000-$58,000. Confidence 45%. Wrong if BTC loses $43,000 or ETF flows stay net negative into 20 Dec - $40,000 retests."""
 
-os.makedirs("/output", exist_ok=True)
-with open("/output/entry.txt", "wb") as output:
-    output.write(ENTRY_TEXT.encode("utf-8"))
+
+def main():
+    os.makedirs("/output", exist_ok=True)
+    with open("/output/entry.txt", "wb") as output:
+        output.write(ENTRY_TEXT.encode("utf-8"))
+
+
+if __name__ == "__main__":
+    main()
